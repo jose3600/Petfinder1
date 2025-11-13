@@ -1,0 +1,151 @@
+/* 🎨 Variáveis de cor (modo claro e escuro) */
+:root {
+    --bg-color: #f4f4f4;
+    --text-color: #222;
+    --card-color: #fff;
+    --header-color: #2c3e50;
+    --accent-color: #3498db;
+    --shadow: rgba(0, 0, 0, 0.1);
+    
+}
+
+body.dark {
+    --bg-color: #1e1e1e;
+    --text-color: #eee;
+    --card-color: #2c2c2c;
+    --header-color: #111;
+    --accent-color: #9b59b6;
+    --shadow: rgba(0, 0, 0, 0.4);
+}
+
+/* 🌍 Base */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* 🐾 Cabeçalho */
+header {
+    background-color: var(--header-color);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    position: relative;
+    text-align: center;
+}
+
+#toggle-theme {
+    position: absolute;
+    right: 1rem;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+/* 🔎 Filtros */
+main {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.filters {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    margin-bottom: 1rem;
+}
+
+#search, #city-filter {
+    width: 100%;
+    padding: 0.8rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: var(--card-color);
+    color: var(--text-color);
+}
+
+#search:focus, #city-filter:focus {
+    outline: 2px solid var(--accent-color);
+}
+
+/* 📋 Cartões de ONG */
+.ong-card {
+    background-color: var(--card-color);
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px var(--shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ong-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 10px var(--shadow);
+}
+
+.ong-card h2 {
+    margin: 0 0 0.5rem 0;
+    color: var(--accent-color);
+    font-size: 1.2rem;
+}
+
+.ong-card p {
+    margin: 0.3rem 0;
+}
+
+.ong-card a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.ong-card a:hover {
+    text-decoration: underline;
+}
+
+/* 🦶 Rodapé */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: var(--header-color);
+    color: white;
+    margin-top: 2rem;
+}
+
+/* 📱 Responsivo */
+@media (max-width: 600px) {
+    main {
+        margin: 1rem;
+    }
+
+    .filters {
+        flex-direction: column;
+    }
+
+    header h1 {
+        font-size: 1.2rem;
+    }
+}
+    /* 🖼️ Estilo das imagens das ONGs */
+.ong-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.ong-img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 2px 6px var(--shadow);
+}

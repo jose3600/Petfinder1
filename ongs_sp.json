@@ -1,0 +1,92 @@
+[
+  {
+    "nome": "Instituto AMPARA Animal",
+    "endereco": "São Paulo, SP",
+    "site": "https://institutoamparanimal.org.br/",
+    "servicos": "Mutirões de castração; vacinação de cães e gatos; controle populacional"
+  },
+  {
+    "nome": "Projeto MiAu",
+    "endereco": "Guarulhos, SP",
+    "site": "https://www.projetomiau.org.br/",
+    "servicos": "Castrações e check ups a valores sociais (cães e gatos)"
+  },
+  {
+    "nome": "Associação Protetora dos Animais de Cotia (APAC)",
+    "endereco": "Cotia, SP",
+    "site": "https://www.atados.com.br/ong/associacao-protetora-dos-animais-de-cotia-apac",
+    "servicos": "Castração e vacinação gratuitas de cães e gatos"
+  },
+  {
+    "nome": "ATEAC (Instituto para Atividades, Terapias e Educação Assistida por Animais)",
+    "endereco": "Campinas-SP",
+    "site": "https://ateac.org.br",
+    "servicos": "Terapia assistida por animais, inclusão social, educação com apoio animal"
+  },
+  {
+    "nome": "AAAC Associação Amigos dos Animais de Campinas",
+    "endereco": "Campinas-SP",
+    "site": "https://aaac.org.br",
+    "servicos": "Resgate de cães e gatos, castração, adoção, conscientização sobre guarda responsável."
+  },
+  {
+    "nome": "Amor de Bicho",
+    "endereco": "Campinas-SP",
+    "site": "http://amordebicho.org.br/",
+    "servicos": "Proteção animal: cães/gatos resgatados, adoção, cuidados"
+  },
+  {
+    "nome": "Viralatinhas",
+    "endereco": "Sumaré-SP",
+    "site": "https://viralatinhas.com",
+    "servicos": "Resgate e adoção de cães e gatos, castração, feiras de adoção, campanhas educativas."
+  },
+  {
+    "nome": "SOS Animais Paulínia SP",
+    "endereco": "Paulínia-SP",
+    "site": "https://adotar.com.br/paulinia-sp",
+    "servicos": "Proteção animal em Paulínia: adoção, arrecadação de ração/medicamentos etc."
+  },
+  {
+    "nome": "ONG S.E.H. Social Saúde, Educação e Habitação",
+    "endereco": "Estado de São Paulo (plas regional)",
+    "site": "https://www.ongsehsocial.org.br",
+    "servicos": "Ações de promoção social: crianças, jovens, adultos, meio ambiente, proteção dos animais, habitação, educação"
+  },
+  {
+    "nome": "Instituto PUF de Proteção Animal",
+    "endereco": "São Paulo SP",
+    "site": "https://institutopuf.ong.br",
+    "servicos": "Resgate de animais vítimas de abandono e maus-tratos; apoio a protetores independentes; manutenção de abrigos parceiros; alimentação, cuidados médicos e adoção."
+  },
+  {
+    "nome": "Associação Sempre a Seu Lado",
+    "endereco": "Araras-SP",
+    "site": "https://sempreaseulado.org.br",
+    "servicos": "Resgate de cães/gatos abandonados, castração, vacinação, tratamento, feiras de adoção"
+  },
+  {
+    "nome": "ONG PAS Projeto Adote Suzano",
+    "endereco": "Suzano-SP",
+    "site": "https://www.projetoadotesuzano.com.br",
+    "servicos": "Resgate de cães/gatos, adoção responsável, campanhas de castração, atendimento a animais em risco"
+  },
+  {
+    "nome": "ONG Canto da Terra",
+    "endereco": "São Paulo-SP (Zona Norte)",
+    "site": "https://ongcantodaterra.org",
+    "servicos": "Atendimento veterinário, castração, resgate de cães/gatos e outros animais, feiras de adoção"
+  },
+  {
+    "nome": "Pet Amor Proteção",
+    "endereco": "São Paulo-SP",
+    "site": "https://www.petamorprotecao.com.br",
+    "servicos": "Resgate de cães e gatos, apadrinhamento, adoção responsável, lar temporário"
+  },
+  {
+    "nome": "ViraLata ViraCasa",
+    "endereco": "Valinhos (SP)",
+    "site": "https://www.viralataviracasa.com.br",
+    "servicos": "Resgate de animais em situação de abandono, abrigos temporários, tratamentos veterinários (vacinação, medicação), feiras de adoção, conscientização sobre guarda responsável"
+  }
+]
